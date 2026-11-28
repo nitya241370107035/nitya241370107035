@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 54" role="img" aria-label="Section divider — MEMENTO COMMIT">
+  <defs>
+    <pattern id="meanderDark" width="24" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 0 12 L 16 12 L 16 4 L 6 4 L 6 9 L 11 9 M 20 4 L 24 4" fill="none" stroke="#8a2026" stroke-width="1.3"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="24 0" dur="6s" repeatCount="indefinite"/>
+    </pattern>
+  </defs>
+
+  <rect x="12" y="19" width="292" height="16" fill="url(#meanderDark)" opacity="0.85"/>
+  <rect x="536" y="19" width="292" height="16" fill="url(#meanderDark)" opacity="0.85"/>
+
+  <rect x="316" y="11" width="208" height="32" rx="16" fill="#1b0709" stroke="#c92a2a" stroke-width="1.2"/>
+
+  <!-- Left Rotating Laurel Star -->
+  <g transform="translate(338 27)" stroke="#d4a84f" stroke-width="1.1" fill="none">
+    <circle r="7" stroke-dasharray="3 2">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" fill="#e03131" stroke="none"/>
+  </g>
+
+  <text x="420" y="31" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" letter-spacing="2.8" fill="#f3e3c9">
+    MEMENTO COMMIT
+    <animate attributeName="opacity" values="0.72;1;0.72" dur="3.4s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Right Rotating Laurel Star -->
+  <g transform="translate(502 27)" stroke="#d4a84f" stroke-width="1.1" fill="none">
+    <circle r="7" stroke-dasharray="3 2">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" fill="#e03131" stroke="none"/>
+  </g>
+</svg>

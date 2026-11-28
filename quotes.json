@@ -1,0 +1,302 @@
+[
+  {
+    "philosopher": "Socrates",
+    "quote": "The unexamined pull request is not worth merging, yet here we stand at 4:58 PM on Friday.",
+    "context": "Apology of the Maintainer, 399 BC"
+  },
+  {
+    "philosopher": "Socrates",
+    "quote": "True wisdom begins when the engineer admits the compiler error was caused by a missing semicolon.",
+    "context": "Dialogues in the Stack Trace, 404 BC"
+  },
+  {
+    "philosopher": "Socrates",
+    "quote": "Ask not whether the model hallucinates, but whether your own specification ever possessed truth.",
+    "context": "Symposium on Prompting, 416 BC"
+  },
+  {
+    "philosopher": "Plato",
+    "quote": "Every production dashboard is merely a trembling shadow cast upon the wall by a broken API.",
+    "context": "Book VII of the Repository, 375 BC"
+  },
+  {
+    "philosopher": "Plato",
+    "quote": "Before the code runs on bare metal, its pure ideal form must first suffer inside localhost.",
+    "context": "Phaedo of the Staging Cluster, 380 BC"
+  },
+  {
+    "philosopher": "Plato",
+    "quote": "The philosopher-king neither writes boilerplate nor trusts a regex he cannot explain under oath.",
+    "context": "Laws of the Monorepo, 360 BC"
+  },
+  {
+    "philosopher": "Aristotle",
+    "quote": "Excellence is not an act, but a habit of deleting node_modules before asking for help.",
+    "context": "Nicomachean Debugging, 340 BC"
+  },
+  {
+    "philosopher": "Aristotle",
+    "quote": "Nature abhors a vacuum, which is why every empty sprint instantly fills with urgent hotfixes.",
+    "context": "Physics of the Backlog, 335 BC"
+  },
+  {
+    "philosopher": "Aristotle",
+    "quote": "Man is by nature a rational animal until CSS refuses to center a single div.",
+    "context": "Politics of Layout, 330 BC"
+  },
+  {
+    "philosopher": "Diogenes",
+    "quote": "Stand out of my terminal; you are blocking the only passing test I have seen this quarter.",
+    "context": "Notes from an Empty Barrel, 350 BC"
+  },
+  {
+    "philosopher": "Diogenes",
+    "quote": "I sought a stateless microservice without side effects, and returned with three containers and despair.",
+    "context": "Fragments of the Sinope Shell, 342 BC"
+  },
+  {
+    "philosopher": "Diogenes",
+    "quote": "Discard your ornate frameworks; a single shell script and a lukewarm coffee suffice for suffering.",
+    "context": "Letter to a Scrum Master, 338 BC"
+  },
+  {
+    "philosopher": "René Descartes",
+    "quote": "I doubt my tests, I doubt my dependencies, yet I cannot doubt that production is down.",
+    "context": "Meditations on First Deployment, 1641"
+  },
+  {
+    "philosopher": "René Descartes",
+    "quote": "Perhaps an evil demon deceives my senses, returning HTTP 200 while saving nothing to the database.",
+    "context": "Principles of Silent Failure, 1644"
+  },
+  {
+    "philosopher": "René Descartes",
+    "quote": "Divide each impossible bug into as many tiny console logs as required for modest humiliation.",
+    "context": "Discourse on the Hotfix, 1637"
+  },
+  {
+    "philosopher": "Friedrich Nietzsche",
+    "quote": "When you stare long into the legacy codebase, the legacy codebase also opens a Jira ticket on you.",
+    "context": "Beyond Good and Readable Code, 1886"
+  },
+  {
+    "philosopher": "Friedrich Nietzsche",
+    "quote": "He who has a clear why can endure almost any dependency upgrade without weeping openly.",
+    "context": "Twilight of the Packages, 1889"
+  },
+  {
+    "philosopher": "Friedrich Nietzsche",
+    "quote": "The eternal recurrence means you will fix this exact timezone bug again next November.",
+    "context": "The Gay Science of Cron, 1882"
+  },
+  {
+    "philosopher": "Friedrich Nietzsche",
+    "quote": "Man is a rope stretched between prompt and production, suspended above an abyss of deprecated flags.",
+    "context": "Thus Spoke the Terminal, 1883"
+  },
+  {
+    "philosopher": "Albert Camus",
+    "quote": "In the midst of a five-hour outage, I found there was within me an invincible coffee.",
+    "context": "Return to Localhost, 1952"
+  },
+  {
+    "philosopher": "Albert Camus",
+    "quote": "There is only one truly serious philosophical question: whether to refactor now or rewrite from scratch.",
+    "context": "The Myth of the Backlog, 1942"
+  },
+  {
+    "philosopher": "Albert Camus",
+    "quote": "The struggle itself toward green CI is enough to fill a developer's heart, briefly.",
+    "context": "Letters to a QA Engineer, 1946"
+  },
+  {
+    "philosopher": "Marcus Aurelius",
+    "quote": "Waste no more time arguing what a clean commit should be. Make one and revert it quietly.",
+    "context": "Meditations on Main, 175 AD"
+  },
+  {
+    "philosopher": "Marcus Aurelius",
+    "quote": "The impediment to deployment advances action; what blocks the pipeline becomes the pipeline.",
+    "context": "Private Logs from Carnuntum, 172 AD"
+  },
+  {
+    "philosopher": "Marcus Aurelius",
+    "quote": "If a Wi-Fi outage troubles you, remember that the cloud itself is merely someone else's warm computer.",
+    "context": "Reflections During Downtime, 178 AD"
+  },
+  {
+    "philosopher": "Marcus Aurelius",
+    "quote": "Soon you will forget all merge conflicts, and soon all logs will forget your username.",
+    "context": "Meditations on Retention Policies, 180 AD"
+  },
+  {
+    "philosopher": "Seneca",
+    "quote": "We suffer more often in anticipated code review than in actual production incidents.",
+    "context": "Letters from a Stoic Maintainer, 64 AD"
+  },
+  {
+    "philosopher": "Seneca",
+    "quote": "It is not that our sprint is short, but that we waste much of it configuring linters.",
+    "context": "On the Shortness of Sprints, 49 AD"
+  },
+  {
+    "philosopher": "Seneca",
+    "quote": "No wind favors the engineer who ships without reading the migration diff.",
+    "context": "Epistles on Schema Drift, 62 AD"
+  },
+  {
+    "philosopher": "Epictetus",
+    "quote": "Make the best use of what is in your context window, and take the rest as fate.",
+    "context": "Enchiridion of the Prompt, 125 AD"
+  },
+  {
+    "philosopher": "Epictetus",
+    "quote": "It is not failing tests that disturb us, but our refusal to look at the logs.",
+    "context": "Discourses in CI, 108 AD"
+  },
+  {
+    "philosopher": "Immanuel Kant",
+    "quote": "Treat every language model never merely as an autocomplete, but always as a co-author in suffering.",
+    "context": "Groundwork of Artificial Reason, 1785"
+  },
+  {
+    "philosopher": "Immanuel Kant",
+    "quote": "Two things fill the mind with awe: the starry heavens above and a zero-warning build.",
+    "context": "Critique of Practical Pipelines, 1788"
+  },
+  {
+    "philosopher": "Immanuel Kant",
+    "quote": "Out of the crooked timber of legacy YAML, no straight architecture was ever built.",
+    "context": "Idea for a Universal Schema, 1784"
+  },
+  {
+    "philosopher": "Heraclitus",
+    "quote": "Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday.",
+    "context": "On the Nature of Bundles, 500 BC"
+  },
+  {
+    "philosopher": "Heraclitus",
+    "quote": "The path up to staging and the path down to rollback are one and the same.",
+    "context": "Fragments on Deployment, 495 BC"
+  },
+  {
+    "philosopher": "Heraclitus",
+    "quote": "Character is destiny, unless you store credentials in a public repository.",
+    "context": "Ephesian Security Notes, 490 BC"
+  },
+  {
+    "philosopher": "Søren Kierkegaard",
+    "quote": "Life can only be understood backwards, much like a deeply nested stack trace.",
+    "context": "Journals of the Debugger, 1843"
+  },
+  {
+    "philosopher": "Søren Kierkegaard",
+    "quote": "To prompt is to lose one's footing momentarily; not to prompt is to write boilerplate forever.",
+    "context": "The Sickness Unto Legacy, 1849"
+  },
+  {
+    "philosopher": "Søren Kierkegaard",
+    "quote": "Marry the monolith, you will regret it; split into microservices, you will also regret it.",
+    "context": "Either/Or Architecture, 1843"
+  },
+  {
+    "philosopher": "Jean-Paul Sartre",
+    "quote": "Man is condemned to be full-stack; once thrown into production, he owns every broken webhook.",
+    "context": "Existentialism Is a Runtime Error, 1946"
+  },
+  {
+    "philosopher": "Jean-Paul Sartre",
+    "quote": "Existence precedes documentation, which is why nobody knows what this flag does.",
+    "context": "Being and Undefined, 1943"
+  },
+  {
+    "philosopher": "Baruch Spinoza",
+    "quote": "God, or Nature, is entirely deterministic, unlike a distributed cache under Friday evening traffic.",
+    "context": "Ethics Demonstrated in YAML, 1677"
+  },
+  {
+    "philosopher": "Baruch Spinoza",
+    "quote": "Do not weep, do not wax indignant over flaky tests, but understand the race condition.",
+    "context": "Treatise on Async Timing, 1670"
+  },
+  {
+    "philosopher": "Arthur Schopenhauer",
+    "quote": "Every dependency update passes through three stages: confidence, compilation terror, and silent reversion.",
+    "context": "The World as Build and Representation, 1818"
+  },
+  {
+    "philosopher": "Arthur Schopenhauer",
+    "quote": "Software swings like a pendulum backward and forward between sheer boredom and unrecoverable outage.",
+    "context": "Essays on Uptime, 1851"
+  },
+  {
+    "philosopher": "Zeno of Citium",
+    "quote": "We have two eyes and one keyboard, so we may read twice as many docs before pasting.",
+    "context": "Stoic Fragments on Copy-Paste, 300 BC"
+  },
+  {
+    "philosopher": "Zeno of Elea",
+    "quote": "Before the download reaches one hundred percent, it must first endure ninety-nine percent eternally.",
+    "context": "Paradoxes of the Progress Bar, 450 BC"
+  },
+  {
+    "philosopher": "Epicurus",
+    "quote": "Do not spoil what works locally by desiring what has not yet passed staging.",
+    "context": "Letter to Menoeceus on Prod, 290 BC"
+  },
+  {
+    "philosopher": "Epicurus",
+    "quote": "Death is nothing to us: when we exist, the server lives; when the server dies, we sleep.",
+    "context": "Principal Doctrines of PagerDuty, 285 BC"
+  },
+  {
+    "philosopher": "Thomas Hobbes",
+    "quote": "Without strict type checking, the life of code is solitary, poor, nasty, brutish, and short.",
+    "context": "Leviathan of Dynamic Typing, 1651"
+  },
+  {
+    "philosopher": "Blaise Pascal",
+    "quote": "All of humanity's problems stem from an engineer's inability to sit quietly without optimizing prematurely.",
+    "context": "Pensées on Latency, 1670"
+  },
+  {
+    "philosopher": "Blaise Pascal",
+    "quote": "The eternal silence of these infinite log files terrifies me.",
+    "context": "Pensées on Observability, 1669"
+  },
+  {
+    "philosopher": "Socrates",
+    "quote": "The prompt engineer who knows what he wants from the oracle already commands half the kingdom.",
+    "context": "Republic of Tokens, 395 BC"
+  },
+  {
+    "philosopher": "Plato",
+    "quote": "Nothing in the sublunar world is permanent, least of all an undocumented environment variable.",
+    "context": "Timaeus of Dotenv, 360 BC"
+  },
+  {
+    "philosopher": "Aristotle",
+    "quote": "A single swallowed exception does not make a summer, though it does ruin Tuesday.",
+    "context": "Ethics of Try-Catch, 332 BC"
+  },
+  {
+    "philosopher": "Marcus Aurelius",
+    "quote": "Accept the tokens the model gives you, and inspect the diff without arrogance.",
+    "context": "Meditations on Temperature Zero, 179 AD"
+  },
+  {
+    "philosopher": "Friedrich Nietzsche",
+    "quote": "To build anything with great models, one must still have chaos in one's prompt.",
+    "context": "Zarathustra's System Prompt, 1885"
+  },
+  {
+    "philosopher": "Seneca",
+    "quote": "We begin to lose our sanity not when the code breaks, but when it works inexplicably.",
+    "context": "Epistles on Magic Behavior, 63 AD"
+  },
+  {
+    "philosopher": "Diogenes",
+    "quote": "Behold a senior architect: a developer who successfully restarted the container and billed for wisdom.",
+    "context": "Anecdotes of the Tub, 345 BC"
+  }
+]

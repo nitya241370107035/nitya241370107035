@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Baruch Spinoza: God, or Nature, is entirely deterministic, unlike a distributed cache under Friday evening traffic. (Ethics Demonstrated in YAML, 1677)">
+  <defs>
+    <linearGradient id="cardBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbf0dc"/>
+      <stop offset="50%" stop-color="#efe0c2"/>
+      <stop offset="100%" stop-color="#e2caa3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="840" height="220" rx="8" fill="url(#cardBg_light)"/>
+  <rect x="10" y="10" width="820" height="200" rx="5" fill="none" stroke="#8c1414" stroke-width="1.5"/>
+  <rect x="17" y="17" width="806" height="186" rx="3" fill="none" stroke="#8f651d" stroke-width="0.85" stroke-opacity="0.7"/>
+
+  <text x="36" y="42" font-family="'Courier New', Courier, monospace" font-size="11" font-weight="bold" letter-spacing="2" fill="#8c1414">
+    LAYER I // SCHEDULED ORACLE DECREE (6H CRON)
+  </text>
+  <circle cx="800" cy="38" r="4" fill="#a61b1b">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <line x1="36" y1="53" x2="804" y2="53" stroke="#c3a47d" stroke-width="1"/>
+
+  <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#211111">
+    <tspan x="420" dy="0">“God, or Nature, is entirely deterministic, unlike a</tspan>
+    <tspan x="420" dy="28">distributed cache under Friday evening traffic.”</tspan>
+  </text>
+
+  <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#8c1414">
+    — BARUCH SPINOZA
+  </text>
+  <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#573831">
+    Ethics Demonstrated in YAML, 1677  •  INSCRIBED 2026-11-28 16:09 UTC
+  </text>
+
+  <g transform="translate(788 176)" opacity="0.9">
+    <circle r="14" fill="#8c1414" stroke="#8c1414" stroke-width="1.1"/>
+    <circle r="10" fill="none" stroke="#f5e6cc" stroke-width="0.8"/>
+    <text x="0" y="3.5" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="bold" fill="#f5e6cc">Ω</text>
+  </g>
+</svg>

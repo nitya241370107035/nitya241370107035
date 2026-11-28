@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 290" role="img" aria-label="Plato — Chair of Ideal Staging Environments">
+  <defs>
+    <radialGradient id="pDarkBg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#2b0d11"/>
+      <stop offset="100%" stop-color="#120506"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="290" rx="8" fill="url(#pDarkBg)"/>
+  <rect x="7" y="7" width="226" height="276" rx="5" fill="none" stroke="#8a2026" stroke-width="1.3"/>
+  <rect x="12" y="12" width="216" height="266" rx="3" fill="none" stroke="#b08432" stroke-width="0.7" opacity="0.65"/>
+
+  <text x="120" y="29" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10" letter-spacing="2" fill="#d4a84f">CHAIR II  •  375 BC</text>
+
+  <circle cx="120" cy="132" r="76" fill="#180709" stroke="#7a181d" stroke-width="1.4"/>
+  <!-- Rotating Platonic Solid / Geometric Form Halo -->
+  <g transform="translate(120 118)" stroke="#d4a84f" stroke-width="1" fill="none" opacity="0.55">
+    <polygon points="0,-54 47,27 -47,27">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,54 47,-27 -47,-27" stroke="#c92a2a">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <!-- Broad Shoulders Bust -->
+  <path d="M 56 196 C 60 170 84 162 120 162 C 156 162 180 170 184 196 Z" fill="#46181d" stroke="#d4a84f" stroke-width="1.1"/>
+  <path d="M 86 164 L 116 196 M 154 164 L 124 196" stroke="#c92a2a" stroke-width="1.2"/>
+  <rect x="108" y="148" width="24" height="18" fill="#d8b994" stroke="#3a161a" stroke-width="1"/>
+  <!-- Head & Broad Hair -->
+  <path d="M 90 118 C 88 92 102 82 120 82 C 138 82 152 92 150 118 Z" fill="#7c5d49" stroke="#3a161a" stroke-width="1.1"/>
+  <ellipse cx="120" cy="122" rx="26" ry="30" fill="#e5caa6" stroke="#3a161a" stroke-width="1.1"/>
+  <path d="M 94 114 C 95 96 108 92 120 96 C 132 92 145 96 146 114 C 138 104 128 102 120 105 C 112 102 102 104 94 114 Z" fill="#7c5d49"/>
+  <!-- Serene Brows & Blinking Eyes -->
+  <line x1="103" y1="114" x2="115" y2="114" stroke="#3a161a" stroke-width="1.6"/>
+  <line x1="125" y1="114" x2="137" y2="114" stroke="#3a161a" stroke-width="1.6"/>
+  <ellipse cx="109" cy="120" rx="2.8" ry="2.4" fill="#1e0a0c">
+    <animate attributeName="ry" values="2.4;2.4;0.3;2.4;2.4" keyTimes="0;0.90;0.93;0.96;1" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="131" cy="120" rx="2.8" ry="2.4" fill="#1e0a0c">
+    <animate attributeName="ry" values="2.4;2.4;0.3;2.4;2.4" keyTimes="0;0.90;0.93;0.96;1" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+  <!-- Nose -->
+  <line x1="120" y1="117" x2="120" y2="129" stroke="#6b4432" stroke-width="1.4"/>
+  <!-- Flowing Long Beard -->
+  <path d="M 95 130 C 94 156 108 172 120 174 C 132 172 146 156 145 130 C 136 135 128 134 120 134 C 112 134 104 135 95 130 Z" fill="#8f725c" stroke="#3a161a" stroke-width="1.1"/>
+  <path d="M 111 139 L 129 139" stroke="#3a161a" stroke-width="1.2"/>
+  <line x1="112" y1="145" x2="114" y2="165" stroke="#5e4535" stroke-width="1"/>
+  <line x1="120" y1="145" x2="120" y2="168" stroke="#5e4535" stroke-width="1"/>
+  <line x1="128" y1="145" x2="126" y2="165" stroke="#5e4535" stroke-width="1"/>
+
+  <rect x="20" y="218" width="200" height="54" rx="4" fill="#140507" stroke="#8a2026" stroke-width="1"/>
+  <text x="120" y="237" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" letter-spacing="1.5" fill="#f5e6cc">PLATO</text>
+  <text x="120" y="253" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10.2" font-style="italic" fill="#d4a84f">Chair of Abstract Forms,</text>
+  <text x="120" y="266" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10.2" font-style="italic" fill="#cdb596">Institute of Staging Shadows</text>
+</svg>
