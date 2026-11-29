@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:The path up to staging and the path down to rollback are one and the same. -->
+<!-- LAST_QUOTE:Treat every language model never merely as an autocomplete, but always as a co-author in suffering. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Heraclitus: The path up to staging and the path down to rollback are one and the same. (Fragments on Deployment, 495 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Immanuel Kant: Treat every language model never merely as an autocomplete, but always as a co-author in suffering. (Groundwork of Artificial Reason, 1785)">
   </picture>
   <br/>
-  <sub><em>“The path up to staging and the path down to rollback are one and the same.”</em> — <strong>Heraclitus</strong>, Fragments on Deployment, 495 BC</sub>
+  <sub><em>“Treat every language model never merely as an autocomplete, but always as a co-author in suffering.”</em> — <strong>Immanuel Kant</strong>, Groundwork of Artificial Reason, 1785</sub>
 </div>
 <!--QUOTE:END-->
 
