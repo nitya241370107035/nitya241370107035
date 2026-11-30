@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:God, or Nature, is entirely deterministic, unlike a distributed cache under Friday evening traffic. -->
+<!-- LAST_QUOTE:We suffer more often in anticipated code review than in actual production incidents. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Baruch Spinoza: God, or Nature, is entirely deterministic, unlike a distributed cache under Friday evening traffic. (Ethics Demonstrated in YAML, 1677)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Seneca: We suffer more often in anticipated code review than in actual production incidents. (Letters from a Stoic Maintainer, 64 AD)">
   </picture>
   <br/>
-  <sub><em>“God, or Nature, is entirely deterministic, unlike a distributed cache under Friday evening traffic.”</em> — <strong>Baruch Spinoza</strong>, Ethics Demonstrated in YAML, 1677</sub>
+  <sub><em>“We suffer more often in anticipated code review than in actual production incidents.”</em> — <strong>Seneca</strong>, Letters from a Stoic Maintainer, 64 AD</sub>
 </div>
 <!--QUOTE:END-->
 
