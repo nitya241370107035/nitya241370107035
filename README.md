@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:We suffer more often in anticipated code review than in actual production incidents. -->
+<!-- LAST_QUOTE:Every dependency update passes through three stages: confidence, compilation terror, and silent reversion. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Seneca: We suffer more often in anticipated code review than in actual production incidents. (Letters from a Stoic Maintainer, 64 AD)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Arthur Schopenhauer: Every dependency update passes through three stages: confidence, compilation terror, and silent reversion. (The World as Build and Representation, 1818)">
   </picture>
   <br/>
-  <sub><em>“We suffer more often in anticipated code review than in actual production incidents.”</em> — <strong>Seneca</strong>, Letters from a Stoic Maintainer, 64 AD</sub>
+  <sub><em>“Every dependency update passes through three stages: confidence, compilation terror, and silent reversion.”</em> — <strong>Arthur Schopenhauer</strong>, The World as Build and Representation, 1818</sub>
 </div>
 <!--QUOTE:END-->
 
