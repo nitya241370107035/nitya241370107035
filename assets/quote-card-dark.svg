@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Blaise Pascal: All of humanity&#x27;s problems stem from an engineer&#x27;s inability to sit quietly without optimizing prematurely. (Pensées on Latency, 1670)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Plato: The philosopher-king neither writes boilerplate nor trusts a regex he cannot explain under oath. (Laws of the Monorepo, 360 BC)">
   <defs>
     <linearGradient id="cardBg_dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#260b0f"/>
@@ -19,17 +19,16 @@
   </circle>
   <line x1="36" y1="53" x2="804" y2="53" stroke="#66161b" stroke-width="1"/>
 
-  <text y="88" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#f6e7cd">
-    <tspan x="420" dy="0">“All of humanity&#x27;s problems stem from an engineer&#x27;s</tspan>
-    <tspan x="420" dy="28">inability to sit quietly without optimizing</tspan>
-    <tspan x="420" dy="28">prematurely.”</tspan>
+  <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#f6e7cd">
+    <tspan x="420" dy="0">“The philosopher-king neither writes boilerplate nor</tspan>
+    <tspan x="420" dy="28">trusts a regex he cannot explain under oath.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#e65050">
-    — BLAISE PASCAL
+    — PLATO
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#cbb394">
-    Pensées on Latency, 1670  •  INSCRIBED 2026-12-04 07:38 UTC
+    Laws of the Monorepo, 360 BC  •  INSCRIBED 2026-12-04 20:31 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">

@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:All of humanity's problems stem from an engineer's inability to sit quietly without optimizing prematurely. -->
+<!-- LAST_QUOTE:The philosopher-king neither writes boilerplate nor trusts a regex he cannot explain under oath. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Blaise Pascal: All of humanity&#x27;s problems stem from an engineer&#x27;s inability to sit quietly without optimizing prematurely. (Pensées on Latency, 1670)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Plato: The philosopher-king neither writes boilerplate nor trusts a regex he cannot explain under oath. (Laws of the Monorepo, 360 BC)">
   </picture>
   <br/>
-  <sub><em>“All of humanity&#x27;s problems stem from an engineer&#x27;s inability to sit quietly without optimizing prematurely.”</em> — <strong>Blaise Pascal</strong>, Pensées on Latency, 1670</sub>
+  <sub><em>“The philosopher-king neither writes boilerplate nor trusts a regex he cannot explain under oath.”</em> — <strong>Plato</strong>, Laws of the Monorepo, 360 BC</sub>
 </div>
 <!--QUOTE:END-->
 
