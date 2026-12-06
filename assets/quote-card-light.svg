@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Arthur Schopenhauer: Every dependency update passes through three stages: confidence, compilation terror, and silent reversion. (The World as Build and Representation, 1818)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Blaise Pascal: All of humanity&#x27;s problems stem from an engineer&#x27;s inability to sit quietly without optimizing prematurely. (Pensées on Latency, 1670)">
   <defs>
     <linearGradient id="cardBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fbf0dc"/>
@@ -19,16 +19,17 @@
   </circle>
   <line x1="36" y1="53" x2="804" y2="53" stroke="#c3a47d" stroke-width="1"/>
 
-  <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#211111">
-    <tspan x="420" dy="0">“Every dependency update passes through three stages:</tspan>
-    <tspan x="420" dy="28">confidence, compilation terror, and silent reversion.”</tspan>
+  <text y="88" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#211111">
+    <tspan x="420" dy="0">“All of humanity&#x27;s problems stem from an engineer&#x27;s</tspan>
+    <tspan x="420" dy="28">inability to sit quietly without optimizing</tspan>
+    <tspan x="420" dy="28">prematurely.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#8c1414">
-    — ARTHUR SCHOPENHAUER
+    — BLAISE PASCAL
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#573831">
-    The World as Build and Representation, 1818  •  INSCRIBED 2026-12-05 20:06 UTC
+    Pensées on Latency, 1670  •  INSCRIBED 2026-12-06 06:39 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">

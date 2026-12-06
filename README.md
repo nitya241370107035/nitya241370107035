@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Every dependency update passes through three stages: confidence, compilation terror, and silent reversion. -->
+<!-- LAST_QUOTE:All of humanity's problems stem from an engineer's inability to sit quietly without optimizing prematurely. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Arthur Schopenhauer: Every dependency update passes through three stages: confidence, compilation terror, and silent reversion. (The World as Build and Representation, 1818)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Blaise Pascal: All of humanity&#x27;s problems stem from an engineer&#x27;s inability to sit quietly without optimizing prematurely. (Pensées on Latency, 1670)">
   </picture>
   <br/>
-  <sub><em>“Every dependency update passes through three stages: confidence, compilation terror, and silent reversion.”</em> — <strong>Arthur Schopenhauer</strong>, The World as Build and Representation, 1818</sub>
+  <sub><em>“All of humanity&#x27;s problems stem from an engineer&#x27;s inability to sit quietly without optimizing prematurely.”</em> — <strong>Blaise Pascal</strong>, Pensées on Latency, 1670</sub>
 </div>
 <!--QUOTE:END-->
 
