@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Heraclitus: The path up to staging and the path down to rollback are one and the same. (Fragments on Deployment, 495 BC)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Seneca: It is not that our sprint is short, but that we waste much of it configuring linters. (On the Shortness of Sprints, 49 AD)">
   <defs>
     <linearGradient id="cardBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fbf0dc"/>
@@ -20,15 +20,15 @@
   <line x1="36" y1="53" x2="804" y2="53" stroke="#c3a47d" stroke-width="1"/>
 
   <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#211111">
-    <tspan x="420" dy="0">“The path up to staging and the path down to rollback</tspan>
-    <tspan x="420" dy="28">are one and the same.”</tspan>
+    <tspan x="420" dy="0">“It is not that our sprint is short, but that we waste</tspan>
+    <tspan x="420" dy="28">much of it configuring linters.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#8c1414">
-    — HERACLITUS
+    — SENECA
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#573831">
-    Fragments on Deployment, 495 BC  •  INSCRIBED 2026-12-06 20:05 UTC
+    On the Shortness of Sprints, 49 AD  •  INSCRIBED 2026-12-07 07:09 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">
