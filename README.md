@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Do not weep, do not wax indignant over flaky tests, but understand the race condition. -->
+<!-- LAST_QUOTE:I sought a stateless microservice without side effects, and returned with three containers and despair. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Baruch Spinoza: Do not weep, do not wax indignant over flaky tests, but understand the race condition. (Treatise on Async Timing, 1670)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Diogenes: I sought a stateless microservice without side effects, and returned with three containers and despair. (Fragments of the Sinope Shell, 342 BC)">
   </picture>
   <br/>
-  <sub><em>“Do not weep, do not wax indignant over flaky tests, but understand the race condition.”</em> — <strong>Baruch Spinoza</strong>, Treatise on Async Timing, 1670</sub>
+  <sub><em>“I sought a stateless microservice without side effects, and returned with three containers and despair.”</em> — <strong>Diogenes</strong>, Fragments of the Sinope Shell, 342 BC</sub>
 </div>
 <!--QUOTE:END-->
 
