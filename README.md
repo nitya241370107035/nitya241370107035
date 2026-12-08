@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:It is not that our sprint is short, but that we waste much of it configuring linters. -->
+<!-- LAST_QUOTE:Do not weep, do not wax indignant over flaky tests, but understand the race condition. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Seneca: It is not that our sprint is short, but that we waste much of it configuring linters. (On the Shortness of Sprints, 49 AD)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Baruch Spinoza: Do not weep, do not wax indignant over flaky tests, but understand the race condition. (Treatise on Async Timing, 1670)">
   </picture>
   <br/>
-  <sub><em>“It is not that our sprint is short, but that we waste much of it configuring linters.”</em> — <strong>Seneca</strong>, On the Shortness of Sprints, 49 AD</sub>
+  <sub><em>“Do not weep, do not wax indignant over flaky tests, but understand the race condition.”</em> — <strong>Baruch Spinoza</strong>, Treatise on Async Timing, 1670</sub>
 </div>
 <!--QUOTE:END-->
 
