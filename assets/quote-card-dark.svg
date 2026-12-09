@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Aristotle: Man is by nature a rational animal until CSS refuses to center a single div. (Politics of Layout, 330 BC)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Heraclitus: Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday. (On the Nature of Bundles, 500 BC)">
   <defs>
     <linearGradient id="cardBg_dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#260b0f"/>
@@ -20,15 +20,15 @@
   <line x1="36" y1="53" x2="804" y2="53" stroke="#66161b" stroke-width="1"/>
 
   <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#f6e7cd">
-    <tspan x="420" dy="0">“Man is by nature a rational animal until CSS refuses to</tspan>
-    <tspan x="420" dy="28">center a single div.”</tspan>
+    <tspan x="420" dy="0">“Everything flows, nothing stands still, especially not</tspan>
+    <tspan x="420" dy="28">the JavaScript ecosystem between Tuesday and Thursday.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#e65050">
-    — ARISTOTLE
+    — HERACLITUS
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#cbb394">
-    Politics of Layout, 330 BC  •  INSCRIBED 2026-12-09 03:29 UTC
+    On the Nature of Bundles, 500 BC  •  INSCRIBED 2026-12-09 20:17 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">
