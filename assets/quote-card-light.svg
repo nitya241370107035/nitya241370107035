@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Diogenes: I sought a stateless microservice without side effects, and returned with three containers and despair. (Fragments of the Sinope Shell, 342 BC)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Aristotle: Man is by nature a rational animal until CSS refuses to center a single div. (Politics of Layout, 330 BC)">
   <defs>
     <linearGradient id="cardBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fbf0dc"/>
@@ -20,15 +20,15 @@
   <line x1="36" y1="53" x2="804" y2="53" stroke="#c3a47d" stroke-width="1"/>
 
   <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#211111">
-    <tspan x="420" dy="0">“I sought a stateless microservice without side effects,</tspan>
-    <tspan x="420" dy="28">and returned with three containers and despair.”</tspan>
+    <tspan x="420" dy="0">“Man is by nature a rational animal until CSS refuses to</tspan>
+    <tspan x="420" dy="28">center a single div.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#8c1414">
-    — DIOGENES
+    — ARISTOTLE
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#573831">
-    Fragments of the Sinope Shell, 342 BC  •  INSCRIBED 2026-12-08 17:54 UTC
+    Politics of Layout, 330 BC  •  INSCRIBED 2026-12-09 03:29 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">
