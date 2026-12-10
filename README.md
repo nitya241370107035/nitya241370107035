@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday. -->
+<!-- LAST_QUOTE:We have two eyes and one keyboard, so we may read twice as many docs before pasting. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Heraclitus: Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday. (On the Nature of Bundles, 500 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Zeno of Citium: We have two eyes and one keyboard, so we may read twice as many docs before pasting. (Stoic Fragments on Copy-Paste, 300 BC)">
   </picture>
   <br/>
-  <sub><em>“Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday.”</em> — <strong>Heraclitus</strong>, On the Nature of Bundles, 500 BC</sub>
+  <sub><em>“We have two eyes and one keyboard, so we may read twice as many docs before pasting.”</em> — <strong>Zeno of Citium</strong>, Stoic Fragments on Copy-Paste, 300 BC</sub>
 </div>
 <!--QUOTE:END-->
 
