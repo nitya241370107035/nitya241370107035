@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:We have two eyes and one keyboard, so we may read twice as many docs before pasting. -->
+<!-- LAST_QUOTE:Waste no more time arguing what a clean commit should be. Make one and revert it quietly. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Zeno of Citium: We have two eyes and one keyboard, so we may read twice as many docs before pasting. (Stoic Fragments on Copy-Paste, 300 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: Waste no more time arguing what a clean commit should be. Make one and revert it quietly. (Meditations on Main, 175 AD)">
   </picture>
   <br/>
-  <sub><em>“We have two eyes and one keyboard, so we may read twice as many docs before pasting.”</em> — <strong>Zeno of Citium</strong>, Stoic Fragments on Copy-Paste, 300 BC</sub>
+  <sub><em>“Waste no more time arguing what a clean commit should be. Make one and revert it quietly.”</em> — <strong>Marcus Aurelius</strong>, Meditations on Main, 175 AD</sub>
 </div>
 <!--QUOTE:END-->
 
