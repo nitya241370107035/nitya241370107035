@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Waste no more time arguing what a clean commit should be. Make one and revert it quietly. -->
+<!-- LAST_QUOTE:Before the code runs on bare metal, its pure ideal form must first suffer inside localhost. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: Waste no more time arguing what a clean commit should be. Make one and revert it quietly. (Meditations on Main, 175 AD)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Plato: Before the code runs on bare metal, its pure ideal form must first suffer inside localhost. (Phaedo of the Staging Cluster, 380 BC)">
   </picture>
   <br/>
-  <sub><em>“Waste no more time arguing what a clean commit should be. Make one and revert it quietly.”</em> — <strong>Marcus Aurelius</strong>, Meditations on Main, 175 AD</sub>
+  <sub><em>“Before the code runs on bare metal, its pure ideal form must first suffer inside localhost.”</em> — <strong>Plato</strong>, Phaedo of the Staging Cluster, 380 BC</sub>
 </div>
 <!--QUOTE:END-->
 
