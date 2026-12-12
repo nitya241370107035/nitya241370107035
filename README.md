@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Before the code runs on bare metal, its pure ideal form must first suffer inside localhost. -->
+<!-- LAST_QUOTE:Divide each impossible bug into as many tiny console logs as required for modest humiliation. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Plato: Before the code runs on bare metal, its pure ideal form must first suffer inside localhost. (Phaedo of the Staging Cluster, 380 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="René Descartes: Divide each impossible bug into as many tiny console logs as required for modest humiliation. (Discourse on the Hotfix, 1637)">
   </picture>
   <br/>
-  <sub><em>“Before the code runs on bare metal, its pure ideal form must first suffer inside localhost.”</em> — <strong>Plato</strong>, Phaedo of the Staging Cluster, 380 BC</sub>
+  <sub><em>“Divide each impossible bug into as many tiny console logs as required for modest humiliation.”</em> — <strong>René Descartes</strong>, Discourse on the Hotfix, 1637</sub>
 </div>
 <!--QUOTE:END-->
 

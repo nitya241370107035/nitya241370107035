@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Plato: Before the code runs on bare metal, its pure ideal form must first suffer inside localhost. (Phaedo of the Staging Cluster, 380 BC)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="René Descartes: Divide each impossible bug into as many tiny console logs as required for modest humiliation. (Discourse on the Hotfix, 1637)">
   <defs>
     <linearGradient id="cardBg_dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#260b0f"/>
@@ -20,15 +20,15 @@
   <line x1="36" y1="53" x2="804" y2="53" stroke="#66161b" stroke-width="1"/>
 
   <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#f6e7cd">
-    <tspan x="420" dy="0">“Before the code runs on bare metal, its pure ideal form</tspan>
-    <tspan x="420" dy="28">must first suffer inside localhost.”</tspan>
+    <tspan x="420" dy="0">“Divide each impossible bug into as many tiny console</tspan>
+    <tspan x="420" dy="28">logs as required for modest humiliation.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#e65050">
-    — PLATO
+    — RENÉ DESCARTES
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#cbb394">
-    Phaedo of the Staging Cluster, 380 BC  •  INSCRIBED 2026-12-12 05:30 UTC
+    Discourse on the Hotfix, 1637  •  INSCRIBED 2026-12-12 21:50 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">
