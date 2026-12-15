@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:The unexamined pull request is not worth merging, yet here we stand at 4:58 PM on Friday. -->
+<!-- LAST_QUOTE:Stand out of my terminal; you are blocking the only passing test I have seen this quarter. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Socrates: The unexamined pull request is not worth merging, yet here we stand at 4:58 PM on Friday. (Apology of the Maintainer, 399 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Diogenes: Stand out of my terminal; you are blocking the only passing test I have seen this quarter. (Notes from an Empty Barrel, 350 BC)">
   </picture>
   <br/>
-  <sub><em>“The unexamined pull request is not worth merging, yet here we stand at 4:58 PM on Friday.”</em> — <strong>Socrates</strong>, Apology of the Maintainer, 399 BC</sub>
+  <sub><em>“Stand out of my terminal; you are blocking the only passing test I have seen this quarter.”</em> — <strong>Diogenes</strong>, Notes from an Empty Barrel, 350 BC</sub>
 </div>
 <!--QUOTE:END-->
 
