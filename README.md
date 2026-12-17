@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:I sought a stateless microservice without side effects, and returned with three containers and despair. -->
+<!-- LAST_QUOTE:Discard your ornate frameworks; a single shell script and a lukewarm coffee suffice for suffering. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Diogenes: I sought a stateless microservice without side effects, and returned with three containers and despair. (Fragments of the Sinope Shell, 342 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Diogenes: Discard your ornate frameworks; a single shell script and a lukewarm coffee suffice for suffering. (Letter to a Scrum Master, 338 BC)">
   </picture>
   <br/>
-  <sub><em>“I sought a stateless microservice without side effects, and returned with three containers and despair.”</em> — <strong>Diogenes</strong>, Fragments of the Sinope Shell, 342 BC</sub>
+  <sub><em>“Discard your ornate frameworks; a single shell script and a lukewarm coffee suffice for suffering.”</em> — <strong>Diogenes</strong>, Letter to a Scrum Master, 338 BC</sub>
 </div>
 <!--QUOTE:END-->
 
