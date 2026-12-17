@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Discard your ornate frameworks; a single shell script and a lukewarm coffee suffice for suffering. -->
+<!-- LAST_QUOTE:We begin to lose our sanity not when the code breaks, but when it works inexplicably. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Diogenes: Discard your ornate frameworks; a single shell script and a lukewarm coffee suffice for suffering. (Letter to a Scrum Master, 338 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Seneca: We begin to lose our sanity not when the code breaks, but when it works inexplicably. (Epistles on Magic Behavior, 63 AD)">
   </picture>
   <br/>
-  <sub><em>“Discard your ornate frameworks; a single shell script and a lukewarm coffee suffice for suffering.”</em> — <strong>Diogenes</strong>, Letter to a Scrum Master, 338 BC</sub>
+  <sub><em>“We begin to lose our sanity not when the code breaks, but when it works inexplicably.”</em> — <strong>Seneca</strong>, Epistles on Magic Behavior, 63 AD</sub>
 </div>
 <!--QUOTE:END-->
 
