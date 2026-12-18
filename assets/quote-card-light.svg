@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Plato: Before the code runs on bare metal, its pure ideal form must first suffer inside localhost. (Phaedo of the Staging Cluster, 380 BC)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Seneca: We begin to lose our sanity not when the code breaks, but when it works inexplicably. (Epistles on Magic Behavior, 63 AD)">
   <defs>
     <linearGradient id="cardBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fbf0dc"/>
@@ -20,15 +20,15 @@
   <line x1="36" y1="53" x2="804" y2="53" stroke="#c3a47d" stroke-width="1"/>
 
   <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#211111">
-    <tspan x="420" dy="0">“Before the code runs on bare metal, its pure ideal form</tspan>
-    <tspan x="420" dy="28">must first suffer inside localhost.”</tspan>
+    <tspan x="420" dy="0">“We begin to lose our sanity not when the code breaks,</tspan>
+    <tspan x="420" dy="28">but when it works inexplicably.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#8c1414">
-    — PLATO
+    — SENECA
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#573831">
-    Phaedo of the Staging Cluster, 380 BC  •  INSCRIBED 2026-12-18 04:39 UTC
+    Epistles on Magic Behavior, 63 AD  •  INSCRIBED 2026-12-18 12:16 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">
