@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:We begin to lose our sanity not when the code breaks, but when it works inexplicably. -->
+<!-- LAST_QUOTE:Before the code runs on bare metal, its pure ideal form must first suffer inside localhost. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Seneca: We begin to lose our sanity not when the code breaks, but when it works inexplicably. (Epistles on Magic Behavior, 63 AD)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Plato: Before the code runs on bare metal, its pure ideal form must first suffer inside localhost. (Phaedo of the Staging Cluster, 380 BC)">
   </picture>
   <br/>
-  <sub><em>“We begin to lose our sanity not when the code breaks, but when it works inexplicably.”</em> — <strong>Seneca</strong>, Epistles on Magic Behavior, 63 AD</sub>
+  <sub><em>“Before the code runs on bare metal, its pure ideal form must first suffer inside localhost.”</em> — <strong>Plato</strong>, Phaedo of the Staging Cluster, 380 BC</sub>
 </div>
 <!--QUOTE:END-->
 
