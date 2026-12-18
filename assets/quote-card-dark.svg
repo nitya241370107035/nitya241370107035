@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Seneca: We begin to lose our sanity not when the code breaks, but when it works inexplicably. (Epistles on Magic Behavior, 63 AD)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Friedrich Nietzsche: To build anything with great models, one must still have chaos in one&#x27;s prompt. (Zarathustra&#x27;s System Prompt, 1885)">
   <defs>
     <linearGradient id="cardBg_dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#260b0f"/>
@@ -20,15 +20,15 @@
   <line x1="36" y1="53" x2="804" y2="53" stroke="#66161b" stroke-width="1"/>
 
   <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#f6e7cd">
-    <tspan x="420" dy="0">“We begin to lose our sanity not when the code breaks,</tspan>
-    <tspan x="420" dy="28">but when it works inexplicably.”</tspan>
+    <tspan x="420" dy="0">“To build anything with great models, one must still</tspan>
+    <tspan x="420" dy="28">have chaos in one&#x27;s prompt.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#e65050">
-    — SENECA
+    — FRIEDRICH NIETZSCHE
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#cbb394">
-    Epistles on Magic Behavior, 63 AD  •  INSCRIBED 2026-12-18 12:16 UTC
+    Zarathustra&#x27;s System Prompt, 1885  •  INSCRIBED 2026-12-18 21:43 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">
