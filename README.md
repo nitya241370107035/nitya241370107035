@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Life can only be understood backwards, much like a deeply nested stack trace. -->
+<!-- LAST_QUOTE:Waste no more time arguing what a clean commit should be. Make one and revert it quietly. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Søren Kierkegaard: Life can only be understood backwards, much like a deeply nested stack trace. (Journals of the Debugger, 1843)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: Waste no more time arguing what a clean commit should be. Make one and revert it quietly. (Meditations on Main, 175 AD)">
   </picture>
   <br/>
-  <sub><em>“Life can only be understood backwards, much like a deeply nested stack trace.”</em> — <strong>Søren Kierkegaard</strong>, Journals of the Debugger, 1843</sub>
+  <sub><em>“Waste no more time arguing what a clean commit should be. Make one and revert it quietly.”</em> — <strong>Marcus Aurelius</strong>, Meditations on Main, 175 AD</sub>
 </div>
 <!--QUOTE:END-->
 
