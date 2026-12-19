@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:To build anything with great models, one must still have chaos in one's prompt. -->
+<!-- LAST_QUOTE:There is only one truly serious philosophical question: whether to refactor now or rewrite from scratch. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Friedrich Nietzsche: To build anything with great models, one must still have chaos in one&#x27;s prompt. (Zarathustra&#x27;s System Prompt, 1885)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Albert Camus: There is only one truly serious philosophical question: whether to refactor now or rewrite from scratch. (The Myth of the Backlog, 1942)">
   </picture>
   <br/>
-  <sub><em>“To build anything with great models, one must still have chaos in one&#x27;s prompt.”</em> — <strong>Friedrich Nietzsche</strong>, Zarathustra&#x27;s System Prompt, 1885</sub>
+  <sub><em>“There is only one truly serious philosophical question: whether to refactor now or rewrite from scratch.”</em> — <strong>Albert Camus</strong>, The Myth of the Backlog, 1942</sub>
 </div>
 <!--QUOTE:END-->
 
