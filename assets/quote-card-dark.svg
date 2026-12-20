@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Marcus Aurelius: Accept the tokens the model gives you, and inspect the diff without arrogance. (Meditations on Temperature Zero, 179 AD)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Friedrich Nietzsche: Man is a rope stretched between prompt and production, suspended above an abyss of deprecated flags. (Thus Spoke the Terminal, 1883)">
   <defs>
     <linearGradient id="cardBg_dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#260b0f"/>
@@ -20,15 +20,15 @@
   <line x1="36" y1="53" x2="804" y2="53" stroke="#66161b" stroke-width="1"/>
 
   <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#f6e7cd">
-    <tspan x="420" dy="0">“Accept the tokens the model gives you, and inspect the</tspan>
-    <tspan x="420" dy="28">diff without arrogance.”</tspan>
+    <tspan x="420" dy="0">“Man is a rope stretched between prompt and production,</tspan>
+    <tspan x="420" dy="28">suspended above an abyss of deprecated flags.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#e65050">
-    — MARCUS AURELIUS
+    — FRIEDRICH NIETZSCHE
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#cbb394">
-    Meditations on Temperature Zero, 179 AD  •  INSCRIBED 2026-12-20 04:18 UTC
+    Thus Spoke the Terminal, 1883  •  INSCRIBED 2026-12-20 11:50 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">
