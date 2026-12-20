@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Every production dashboard is merely a trembling shadow cast upon the wall by a broken API. -->
+<!-- LAST_QUOTE:Divide each impossible bug into as many tiny console logs as required for modest humiliation. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Plato: Every production dashboard is merely a trembling shadow cast upon the wall by a broken API. (Book VII of the Repository, 375 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="René Descartes: Divide each impossible bug into as many tiny console logs as required for modest humiliation. (Discourse on the Hotfix, 1637)">
   </picture>
   <br/>
-  <sub><em>“Every production dashboard is merely a trembling shadow cast upon the wall by a broken API.”</em> — <strong>Plato</strong>, Book VII of the Repository, 375 BC</sub>
+  <sub><em>“Divide each impossible bug into as many tiny console logs as required for modest humiliation.”</em> — <strong>René Descartes</strong>, Discourse on the Hotfix, 1637</sub>
 </div>
 <!--QUOTE:END-->
 
