@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Immanuel Kant: Two things fill the mind with awe: the starry heavens above and a zero-warning build. (Critique of Practical Pipelines, 1788)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Marcus Aurelius: Accept the tokens the model gives you, and inspect the diff without arrogance. (Meditations on Temperature Zero, 179 AD)">
   <defs>
     <linearGradient id="cardBg_dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#260b0f"/>
@@ -20,15 +20,15 @@
   <line x1="36" y1="53" x2="804" y2="53" stroke="#66161b" stroke-width="1"/>
 
   <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#f6e7cd">
-    <tspan x="420" dy="0">“Two things fill the mind with awe: the starry heavens</tspan>
-    <tspan x="420" dy="28">above and a zero-warning build.”</tspan>
+    <tspan x="420" dy="0">“Accept the tokens the model gives you, and inspect the</tspan>
+    <tspan x="420" dy="28">diff without arrogance.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#e65050">
-    — IMMANUEL KANT
+    — MARCUS AURELIUS
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#cbb394">
-    Critique of Practical Pipelines, 1788  •  INSCRIBED 2026-12-19 21:00 UTC
+    Meditations on Temperature Zero, 179 AD  •  INSCRIBED 2026-12-20 04:18 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">
