@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Friedrich Nietzsche: Man is a rope stretched between prompt and production, suspended above an abyss of deprecated flags. (Thus Spoke the Terminal, 1883)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Plato: Every production dashboard is merely a trembling shadow cast upon the wall by a broken API. (Book VII of the Repository, 375 BC)">
   <defs>
     <linearGradient id="cardBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fbf0dc"/>
@@ -20,15 +20,15 @@
   <line x1="36" y1="53" x2="804" y2="53" stroke="#c3a47d" stroke-width="1"/>
 
   <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#211111">
-    <tspan x="420" dy="0">“Man is a rope stretched between prompt and production,</tspan>
-    <tspan x="420" dy="28">suspended above an abyss of deprecated flags.”</tspan>
+    <tspan x="420" dy="0">“Every production dashboard is merely a trembling shadow</tspan>
+    <tspan x="420" dy="28">cast upon the wall by a broken API.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#8c1414">
-    — FRIEDRICH NIETZSCHE
+    — PLATO
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#573831">
-    Thus Spoke the Terminal, 1883  •  INSCRIBED 2026-12-20 11:50 UTC
+    Book VII of the Repository, 375 BC  •  INSCRIBED 2026-12-20 17:01 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">

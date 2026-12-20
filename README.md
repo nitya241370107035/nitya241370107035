@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Man is a rope stretched between prompt and production, suspended above an abyss of deprecated flags. -->
+<!-- LAST_QUOTE:Every production dashboard is merely a trembling shadow cast upon the wall by a broken API. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Friedrich Nietzsche: Man is a rope stretched between prompt and production, suspended above an abyss of deprecated flags. (Thus Spoke the Terminal, 1883)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Plato: Every production dashboard is merely a trembling shadow cast upon the wall by a broken API. (Book VII of the Repository, 375 BC)">
   </picture>
   <br/>
-  <sub><em>“Man is a rope stretched between prompt and production, suspended above an abyss of deprecated flags.”</em> — <strong>Friedrich Nietzsche</strong>, Thus Spoke the Terminal, 1883</sub>
+  <sub><em>“Every production dashboard is merely a trembling shadow cast upon the wall by a broken API.”</em> — <strong>Plato</strong>, Book VII of the Repository, 375 BC</sub>
 </div>
 <!--QUOTE:END-->
 
