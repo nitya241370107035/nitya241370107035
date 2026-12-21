@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Marry the monolith, you will regret it; split into microservices, you will also regret it. -->
+<!-- LAST_QUOTE:Two things fill the mind with awe: the starry heavens above and a zero-warning build. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Søren Kierkegaard: Marry the monolith, you will regret it; split into microservices, you will also regret it. (Either/Or Architecture, 1843)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Immanuel Kant: Two things fill the mind with awe: the starry heavens above and a zero-warning build. (Critique of Practical Pipelines, 1788)">
   </picture>
   <br/>
-  <sub><em>“Marry the monolith, you will regret it; split into microservices, you will also regret it.”</em> — <strong>Søren Kierkegaard</strong>, Either/Or Architecture, 1843</sub>
+  <sub><em>“Two things fill the mind with awe: the starry heavens above and a zero-warning build.”</em> — <strong>Immanuel Kant</strong>, Critique of Practical Pipelines, 1788</sub>
 </div>
 <!--QUOTE:END-->
 
