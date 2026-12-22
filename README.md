@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Two things fill the mind with awe: the starry heavens above and a zero-warning build. -->
+<!-- LAST_QUOTE:Accept the tokens the model gives you, and inspect the diff without arrogance. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Immanuel Kant: Two things fill the mind with awe: the starry heavens above and a zero-warning build. (Critique of Practical Pipelines, 1788)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: Accept the tokens the model gives you, and inspect the diff without arrogance. (Meditations on Temperature Zero, 179 AD)">
   </picture>
   <br/>
-  <sub><em>“Two things fill the mind with awe: the starry heavens above and a zero-warning build.”</em> — <strong>Immanuel Kant</strong>, Critique of Practical Pipelines, 1788</sub>
+  <sub><em>“Accept the tokens the model gives you, and inspect the diff without arrogance.”</em> — <strong>Marcus Aurelius</strong>, Meditations on Temperature Zero, 179 AD</sub>
 </div>
 <!--QUOTE:END-->
 
