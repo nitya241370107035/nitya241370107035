@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Before the download reaches one hundred percent, it must first endure ninety-nine percent eternally. -->
+<!-- LAST_QUOTE:Nature abhors a vacuum, which is why every empty sprint instantly fills with urgent hotfixes. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Zeno of Elea: Before the download reaches one hundred percent, it must first endure ninety-nine percent eternally. (Paradoxes of the Progress Bar, 450 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Aristotle: Nature abhors a vacuum, which is why every empty sprint instantly fills with urgent hotfixes. (Physics of the Backlog, 335 BC)">
   </picture>
   <br/>
-  <sub><em>“Before the download reaches one hundred percent, it must first endure ninety-nine percent eternally.”</em> — <strong>Zeno of Elea</strong>, Paradoxes of the Progress Bar, 450 BC</sub>
+  <sub><em>“Nature abhors a vacuum, which is why every empty sprint instantly fills with urgent hotfixes.”</em> — <strong>Aristotle</strong>, Physics of the Backlog, 335 BC</sub>
 </div>
 <!--QUOTE:END-->
 
