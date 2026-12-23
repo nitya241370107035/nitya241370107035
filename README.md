@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Nature abhors a vacuum, which is why every empty sprint instantly fills with urgent hotfixes. -->
+<!-- LAST_QUOTE:To build anything with great models, one must still have chaos in one's prompt. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Aristotle: Nature abhors a vacuum, which is why every empty sprint instantly fills with urgent hotfixes. (Physics of the Backlog, 335 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Friedrich Nietzsche: To build anything with great models, one must still have chaos in one&#x27;s prompt. (Zarathustra&#x27;s System Prompt, 1885)">
   </picture>
   <br/>
-  <sub><em>“Nature abhors a vacuum, which is why every empty sprint instantly fills with urgent hotfixes.”</em> — <strong>Aristotle</strong>, Physics of the Backlog, 335 BC</sub>
+  <sub><em>“To build anything with great models, one must still have chaos in one&#x27;s prompt.”</em> — <strong>Friedrich Nietzsche</strong>, Zarathustra&#x27;s System Prompt, 1885</sub>
 </div>
 <!--QUOTE:END-->
 
