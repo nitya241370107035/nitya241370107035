@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:To build anything with great models, one must still have chaos in one's prompt. -->
+<!-- LAST_QUOTE:Soon you will forget all merge conflicts, and soon all logs will forget your username. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Friedrich Nietzsche: To build anything with great models, one must still have chaos in one&#x27;s prompt. (Zarathustra&#x27;s System Prompt, 1885)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: Soon you will forget all merge conflicts, and soon all logs will forget your username. (Meditations on Retention Policies, 180 AD)">
   </picture>
   <br/>
-  <sub><em>“To build anything with great models, one must still have chaos in one&#x27;s prompt.”</em> — <strong>Friedrich Nietzsche</strong>, Zarathustra&#x27;s System Prompt, 1885</sub>
+  <sub><em>“Soon you will forget all merge conflicts, and soon all logs will forget your username.”</em> — <strong>Marcus Aurelius</strong>, Meditations on Retention Policies, 180 AD</sub>
 </div>
 <!--QUOTE:END-->
 
