@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Soon you will forget all merge conflicts, and soon all logs will forget your username. -->
+<!-- LAST_QUOTE:The impediment to deployment advances action; what blocks the pipeline becomes the pipeline. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: Soon you will forget all merge conflicts, and soon all logs will forget your username. (Meditations on Retention Policies, 180 AD)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: The impediment to deployment advances action; what blocks the pipeline becomes the pipeline. (Private Logs from Carnuntum, 172 AD)">
   </picture>
   <br/>
-  <sub><em>“Soon you will forget all merge conflicts, and soon all logs will forget your username.”</em> — <strong>Marcus Aurelius</strong>, Meditations on Retention Policies, 180 AD</sub>
+  <sub><em>“The impediment to deployment advances action; what blocks the pipeline becomes the pipeline.”</em> — <strong>Marcus Aurelius</strong>, Private Logs from Carnuntum, 172 AD</sub>
 </div>
 <!--QUOTE:END-->
 
