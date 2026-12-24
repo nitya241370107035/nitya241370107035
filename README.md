@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:The impediment to deployment advances action; what blocks the pipeline becomes the pipeline. -->
+<!-- LAST_QUOTE:Every production dashboard is merely a trembling shadow cast upon the wall by a broken API. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: The impediment to deployment advances action; what blocks the pipeline becomes the pipeline. (Private Logs from Carnuntum, 172 AD)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Plato: Every production dashboard is merely a trembling shadow cast upon the wall by a broken API. (Book VII of the Repository, 375 BC)">
   </picture>
   <br/>
-  <sub><em>“The impediment to deployment advances action; what blocks the pipeline becomes the pipeline.”</em> — <strong>Marcus Aurelius</strong>, Private Logs from Carnuntum, 172 AD</sub>
+  <sub><em>“Every production dashboard is merely a trembling shadow cast upon the wall by a broken API.”</em> — <strong>Plato</strong>, Book VII of the Repository, 375 BC</sub>
 </div>
 <!--QUOTE:END-->
 
