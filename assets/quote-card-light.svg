@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Socrates: Ask not whether the model hallucinates, but whether your own specification ever possessed truth. (Symposium on Prompting, 416 BC)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Seneca: No wind favors the engineer who ships without reading the migration diff. (Epistles on Schema Drift, 62 AD)">
   <defs>
     <linearGradient id="cardBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fbf0dc"/>
@@ -20,15 +20,15 @@
   <line x1="36" y1="53" x2="804" y2="53" stroke="#c3a47d" stroke-width="1"/>
 
   <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#211111">
-    <tspan x="420" dy="0">“Ask not whether the model hallucinates, but whether</tspan>
-    <tspan x="420" dy="28">your own specification ever possessed truth.”</tspan>
+    <tspan x="420" dy="0">“No wind favors the engineer who ships without reading</tspan>
+    <tspan x="420" dy="28">the migration diff.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#8c1414">
-    — SOCRATES
+    — SENECA
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#573831">
-    Symposium on Prompting, 416 BC  •  INSCRIBED 2026-12-25 13:21 UTC
+    Epistles on Schema Drift, 62 AD  •  INSCRIBED 2026-12-25 22:37 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">

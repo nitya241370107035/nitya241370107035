@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Ask not whether the model hallucinates, but whether your own specification ever possessed truth. -->
+<!-- LAST_QUOTE:No wind favors the engineer who ships without reading the migration diff. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Socrates: Ask not whether the model hallucinates, but whether your own specification ever possessed truth. (Symposium on Prompting, 416 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Seneca: No wind favors the engineer who ships without reading the migration diff. (Epistles on Schema Drift, 62 AD)">
   </picture>
   <br/>
-  <sub><em>“Ask not whether the model hallucinates, but whether your own specification ever possessed truth.”</em> — <strong>Socrates</strong>, Symposium on Prompting, 416 BC</sub>
+  <sub><em>“No wind favors the engineer who ships without reading the migration diff.”</em> — <strong>Seneca</strong>, Epistles on Schema Drift, 62 AD</sub>
 </div>
 <!--QUOTE:END-->
 
