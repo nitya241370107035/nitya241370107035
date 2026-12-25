@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:We have two eyes and one keyboard, so we may read twice as many docs before pasting. -->
+<!-- LAST_QUOTE:There is only one truly serious philosophical question: whether to refactor now or rewrite from scratch. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Zeno of Citium: We have two eyes and one keyboard, so we may read twice as many docs before pasting. (Stoic Fragments on Copy-Paste, 300 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Albert Camus: There is only one truly serious philosophical question: whether to refactor now or rewrite from scratch. (The Myth of the Backlog, 1942)">
   </picture>
   <br/>
-  <sub><em>“We have two eyes and one keyboard, so we may read twice as many docs before pasting.”</em> — <strong>Zeno of Citium</strong>, Stoic Fragments on Copy-Paste, 300 BC</sub>
+  <sub><em>“There is only one truly serious philosophical question: whether to refactor now or rewrite from scratch.”</em> — <strong>Albert Camus</strong>, The Myth of the Backlog, 1942</sub>
 </div>
 <!--QUOTE:END-->
 
