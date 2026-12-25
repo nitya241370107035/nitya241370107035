@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:There is only one truly serious philosophical question: whether to refactor now or rewrite from scratch. -->
+<!-- LAST_QUOTE:Ask not whether the model hallucinates, but whether your own specification ever possessed truth. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Albert Camus: There is only one truly serious philosophical question: whether to refactor now or rewrite from scratch. (The Myth of the Backlog, 1942)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Socrates: Ask not whether the model hallucinates, but whether your own specification ever possessed truth. (Symposium on Prompting, 416 BC)">
   </picture>
   <br/>
-  <sub><em>“There is only one truly serious philosophical question: whether to refactor now or rewrite from scratch.”</em> — <strong>Albert Camus</strong>, The Myth of the Backlog, 1942</sub>
+  <sub><em>“Ask not whether the model hallucinates, but whether your own specification ever possessed truth.”</em> — <strong>Socrates</strong>, Symposium on Prompting, 416 BC</sub>
 </div>
 <!--QUOTE:END-->
 
