@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:It is not failing tests that disturb us, but our refusal to look at the logs. -->
+<!-- LAST_QUOTE:Do not spoil what works locally by desiring what has not yet passed staging. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Epictetus: It is not failing tests that disturb us, but our refusal to look at the logs. (Discourses in CI, 108 AD)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Epicurus: Do not spoil what works locally by desiring what has not yet passed staging. (Letter to Menoeceus on Prod, 290 BC)">
   </picture>
   <br/>
-  <sub><em>“It is not failing tests that disturb us, but our refusal to look at the logs.”</em> — <strong>Epictetus</strong>, Discourses in CI, 108 AD</sub>
+  <sub><em>“Do not spoil what works locally by desiring what has not yet passed staging.”</em> — <strong>Epicurus</strong>, Letter to Menoeceus on Prod, 290 BC</sub>
 </div>
 <!--QUOTE:END-->
 
