@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday. -->
+<!-- LAST_QUOTE:It is not failing tests that disturb us, but our refusal to look at the logs. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Heraclitus: Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday. (On the Nature of Bundles, 500 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Epictetus: It is not failing tests that disturb us, but our refusal to look at the logs. (Discourses in CI, 108 AD)">
   </picture>
   <br/>
-  <sub><em>“Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday.”</em> — <strong>Heraclitus</strong>, On the Nature of Bundles, 500 BC</sub>
+  <sub><em>“It is not failing tests that disturb us, but our refusal to look at the logs.”</em> — <strong>Epictetus</strong>, Discourses in CI, 108 AD</sub>
 </div>
 <!--QUOTE:END-->
 
