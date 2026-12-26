@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:No wind favors the engineer who ships without reading the migration diff. -->
+<!-- LAST_QUOTE:Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Seneca: No wind favors the engineer who ships without reading the migration diff. (Epistles on Schema Drift, 62 AD)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Heraclitus: Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday. (On the Nature of Bundles, 500 BC)">
   </picture>
   <br/>
-  <sub><em>“No wind favors the engineer who ships without reading the migration diff.”</em> — <strong>Seneca</strong>, Epistles on Schema Drift, 62 AD</sub>
+  <sub><em>“Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday.”</em> — <strong>Heraclitus</strong>, On the Nature of Bundles, 500 BC</sub>
 </div>
 <!--QUOTE:END-->
 
