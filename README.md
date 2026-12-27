@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Life can only be understood backwards, much like a deeply nested stack trace. -->
+<!-- LAST_QUOTE:Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Søren Kierkegaard: Life can only be understood backwards, much like a deeply nested stack trace. (Journals of the Debugger, 1843)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Heraclitus: Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday. (On the Nature of Bundles, 500 BC)">
   </picture>
   <br/>
-  <sub><em>“Life can only be understood backwards, much like a deeply nested stack trace.”</em> — <strong>Søren Kierkegaard</strong>, Journals of the Debugger, 1843</sub>
+  <sub><em>“Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday.”</em> — <strong>Heraclitus</strong>, On the Nature of Bundles, 500 BC</sub>
 </div>
 <!--QUOTE:END-->
 
