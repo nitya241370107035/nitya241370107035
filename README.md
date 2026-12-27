@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Do not spoil what works locally by desiring what has not yet passed staging. -->
+<!-- LAST_QUOTE:To prompt is to lose one's footing momentarily; not to prompt is to write boilerplate forever. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Epicurus: Do not spoil what works locally by desiring what has not yet passed staging. (Letter to Menoeceus on Prod, 290 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Søren Kierkegaard: To prompt is to lose one&#x27;s footing momentarily; not to prompt is to write boilerplate forever. (The Sickness Unto Legacy, 1849)">
   </picture>
   <br/>
-  <sub><em>“Do not spoil what works locally by desiring what has not yet passed staging.”</em> — <strong>Epicurus</strong>, Letter to Menoeceus on Prod, 290 BC</sub>
+  <sub><em>“To prompt is to lose one&#x27;s footing momentarily; not to prompt is to write boilerplate forever.”</em> — <strong>Søren Kierkegaard</strong>, The Sickness Unto Legacy, 1849</sub>
 </div>
 <!--QUOTE:END-->
 
