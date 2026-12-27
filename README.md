@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:To prompt is to lose one's footing momentarily; not to prompt is to write boilerplate forever. -->
+<!-- LAST_QUOTE:Life can only be understood backwards, much like a deeply nested stack trace. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Søren Kierkegaard: To prompt is to lose one&#x27;s footing momentarily; not to prompt is to write boilerplate forever. (The Sickness Unto Legacy, 1849)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Søren Kierkegaard: Life can only be understood backwards, much like a deeply nested stack trace. (Journals of the Debugger, 1843)">
   </picture>
   <br/>
-  <sub><em>“To prompt is to lose one&#x27;s footing momentarily; not to prompt is to write boilerplate forever.”</em> — <strong>Søren Kierkegaard</strong>, The Sickness Unto Legacy, 1849</sub>
+  <sub><em>“Life can only be understood backwards, much like a deeply nested stack trace.”</em> — <strong>Søren Kierkegaard</strong>, Journals of the Debugger, 1843</sub>
 </div>
 <!--QUOTE:END-->
 
