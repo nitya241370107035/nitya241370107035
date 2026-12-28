@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday. -->
+<!-- LAST_QUOTE:If a Wi-Fi outage troubles you, remember that the cloud itself is merely someone else's warm computer. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Heraclitus: Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday. (On the Nature of Bundles, 500 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: If a Wi-Fi outage troubles you, remember that the cloud itself is merely someone else&#x27;s warm computer. (Reflections During Downtime, 178 AD)">
   </picture>
   <br/>
-  <sub><em>“Everything flows, nothing stands still, especially not the JavaScript ecosystem between Tuesday and Thursday.”</em> — <strong>Heraclitus</strong>, On the Nature of Bundles, 500 BC</sub>
+  <sub><em>“If a Wi-Fi outage troubles you, remember that the cloud itself is merely someone else&#x27;s warm computer.”</em> — <strong>Marcus Aurelius</strong>, Reflections During Downtime, 178 AD</sub>
 </div>
 <!--QUOTE:END-->
 
