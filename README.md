@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:If a Wi-Fi outage troubles you, remember that the cloud itself is merely someone else's warm computer. -->
+<!-- LAST_QUOTE:Make the best use of what is in your context window, and take the rest as fate. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: If a Wi-Fi outage troubles you, remember that the cloud itself is merely someone else&#x27;s warm computer. (Reflections During Downtime, 178 AD)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Epictetus: Make the best use of what is in your context window, and take the rest as fate. (Enchiridion of the Prompt, 125 AD)">
   </picture>
   <br/>
-  <sub><em>“If a Wi-Fi outage troubles you, remember that the cloud itself is merely someone else&#x27;s warm computer.”</em> — <strong>Marcus Aurelius</strong>, Reflections During Downtime, 178 AD</sub>
+  <sub><em>“Make the best use of what is in your context window, and take the rest as fate.”</em> — <strong>Epictetus</strong>, Enchiridion of the Prompt, 125 AD</sub>
 </div>
 <!--QUOTE:END-->
 
