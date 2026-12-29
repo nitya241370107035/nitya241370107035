@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Make the best use of what is in your context window, and take the rest as fate. -->
+<!-- LAST_QUOTE:Without strict type checking, the life of code is solitary, poor, nasty, brutish, and short. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Epictetus: Make the best use of what is in your context window, and take the rest as fate. (Enchiridion of the Prompt, 125 AD)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Thomas Hobbes: Without strict type checking, the life of code is solitary, poor, nasty, brutish, and short. (Leviathan of Dynamic Typing, 1651)">
   </picture>
   <br/>
-  <sub><em>“Make the best use of what is in your context window, and take the rest as fate.”</em> — <strong>Epictetus</strong>, Enchiridion of the Prompt, 125 AD</sub>
+  <sub><em>“Without strict type checking, the life of code is solitary, poor, nasty, brutish, and short.”</em> — <strong>Thomas Hobbes</strong>, Leviathan of Dynamic Typing, 1651</sub>
 </div>
 <!--QUOTE:END-->
 
