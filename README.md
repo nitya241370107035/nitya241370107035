@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Without strict type checking, the life of code is solitary, poor, nasty, brutish, and short. -->
+<!-- LAST_QUOTE:The impediment to deployment advances action; what blocks the pipeline becomes the pipeline. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Thomas Hobbes: Without strict type checking, the life of code is solitary, poor, nasty, brutish, and short. (Leviathan of Dynamic Typing, 1651)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: The impediment to deployment advances action; what blocks the pipeline becomes the pipeline. (Private Logs from Carnuntum, 172 AD)">
   </picture>
   <br/>
-  <sub><em>“Without strict type checking, the life of code is solitary, poor, nasty, brutish, and short.”</em> — <strong>Thomas Hobbes</strong>, Leviathan of Dynamic Typing, 1651</sub>
+  <sub><em>“The impediment to deployment advances action; what blocks the pipeline becomes the pipeline.”</em> — <strong>Marcus Aurelius</strong>, Private Logs from Carnuntum, 172 AD</sub>
 </div>
 <!--QUOTE:END-->
 
