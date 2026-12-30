@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Accept the tokens the model gives you, and inspect the diff without arrogance. -->
+<!-- LAST_QUOTE:When you stare long into the legacy codebase, the legacy codebase also opens a Jira ticket on you. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Marcus Aurelius: Accept the tokens the model gives you, and inspect the diff without arrogance. (Meditations on Temperature Zero, 179 AD)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Friedrich Nietzsche: When you stare long into the legacy codebase, the legacy codebase also opens a Jira ticket on you. (Beyond Good and Readable Code, 1886)">
   </picture>
   <br/>
-  <sub><em>“Accept the tokens the model gives you, and inspect the diff without arrogance.”</em> — <strong>Marcus Aurelius</strong>, Meditations on Temperature Zero, 179 AD</sub>
+  <sub><em>“When you stare long into the legacy codebase, the legacy codebase also opens a Jira ticket on you.”</em> — <strong>Friedrich Nietzsche</strong>, Beyond Good and Readable Code, 1886</sub>
 </div>
 <!--QUOTE:END-->
 
