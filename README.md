@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:When you stare long into the legacy codebase, the legacy codebase also opens a Jira ticket on you. -->
+<!-- LAST_QUOTE:Two things fill the mind with awe: the starry heavens above and a zero-warning build. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Friedrich Nietzsche: When you stare long into the legacy codebase, the legacy codebase also opens a Jira ticket on you. (Beyond Good and Readable Code, 1886)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Immanuel Kant: Two things fill the mind with awe: the starry heavens above and a zero-warning build. (Critique of Practical Pipelines, 1788)">
   </picture>
   <br/>
-  <sub><em>“When you stare long into the legacy codebase, the legacy codebase also opens a Jira ticket on you.”</em> — <strong>Friedrich Nietzsche</strong>, Beyond Good and Readable Code, 1886</sub>
+  <sub><em>“Two things fill the mind with awe: the starry heavens above and a zero-warning build.”</em> — <strong>Immanuel Kant</strong>, Critique of Practical Pipelines, 1788</sub>
 </div>
 <!--QUOTE:END-->
 
