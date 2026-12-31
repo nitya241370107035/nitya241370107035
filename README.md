@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Divide each impossible bug into as many tiny console logs as required for modest humiliation. -->
+<!-- LAST_QUOTE:True wisdom begins when the engineer admits the compiler error was caused by a missing semicolon. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="René Descartes: Divide each impossible bug into as many tiny console logs as required for modest humiliation. (Discourse on the Hotfix, 1637)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Socrates: True wisdom begins when the engineer admits the compiler error was caused by a missing semicolon. (Dialogues in the Stack Trace, 404 BC)">
   </picture>
   <br/>
-  <sub><em>“Divide each impossible bug into as many tiny console logs as required for modest humiliation.”</em> — <strong>René Descartes</strong>, Discourse on the Hotfix, 1637</sub>
+  <sub><em>“True wisdom begins when the engineer admits the compiler error was caused by a missing semicolon.”</em> — <strong>Socrates</strong>, Dialogues in the Stack Trace, 404 BC</sub>
 </div>
 <!--QUOTE:END-->
 
