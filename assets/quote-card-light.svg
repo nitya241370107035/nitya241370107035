@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="René Descartes: Perhaps an evil demon deceives my senses, returning HTTP 200 while saving nothing to the database. (Principles of Silent Failure, 1644)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Diogenes: Behold a senior architect: a developer who successfully restarted the container and billed for wisdom. (Anecdotes of the Tub, 345 BC)">
   <defs>
     <linearGradient id="cardBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fbf0dc"/>
@@ -20,15 +20,15 @@
   <line x1="36" y1="53" x2="804" y2="53" stroke="#c3a47d" stroke-width="1"/>
 
   <text y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#211111">
-    <tspan x="420" dy="0">“Perhaps an evil demon deceives my senses, returning</tspan>
-    <tspan x="420" dy="28">HTTP 200 while saving nothing to the database.”</tspan>
+    <tspan x="420" dy="0">“Behold a senior architect: a developer who successfully</tspan>
+    <tspan x="420" dy="28">restarted the container and billed for wisdom.”</tspan>
   </text>
 
   <text x="420" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="bold" letter-spacing="1.4" fill="#8c1414">
-    — RENÉ DESCARTES
+    — DIOGENES
   </text>
   <text x="420" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" fill="#573831">
-    Principles of Silent Failure, 1644  •  INSCRIBED 2026-12-31 23:17 UTC
+    Anecdotes of the Tub, 345 BC  •  INSCRIBED 2027-01-01 05:58 UTC
   </text>
 
   <g transform="translate(788 176)" opacity="0.9">

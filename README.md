@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Perhaps an evil demon deceives my senses, returning HTTP 200 while saving nothing to the database. -->
+<!-- LAST_QUOTE:Behold a senior architect: a developer who successfully restarted the container and billed for wisdom. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="René Descartes: Perhaps an evil demon deceives my senses, returning HTTP 200 while saving nothing to the database. (Principles of Silent Failure, 1644)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Diogenes: Behold a senior architect: a developer who successfully restarted the container and billed for wisdom. (Anecdotes of the Tub, 345 BC)">
   </picture>
   <br/>
-  <sub><em>“Perhaps an evil demon deceives my senses, returning HTTP 200 while saving nothing to the database.”</em> — <strong>René Descartes</strong>, Principles of Silent Failure, 1644</sub>
+  <sub><em>“Behold a senior architect: a developer who successfully restarted the container and billed for wisdom.”</em> — <strong>Diogenes</strong>, Anecdotes of the Tub, 345 BC</sub>
 </div>
 <!--QUOTE:END-->
 
