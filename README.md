@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Character is destiny, unless you store credentials in a public repository. -->
+<!-- LAST_QUOTE:The prompt engineer who knows what he wants from the oracle already commands half the kingdom. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Heraclitus: Character is destiny, unless you store credentials in a public repository. (Ephesian Security Notes, 490 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Socrates: The prompt engineer who knows what he wants from the oracle already commands half the kingdom. (Republic of Tokens, 395 BC)">
   </picture>
   <br/>
-  <sub><em>“Character is destiny, unless you store credentials in a public repository.”</em> — <strong>Heraclitus</strong>, Ephesian Security Notes, 490 BC</sub>
+  <sub><em>“The prompt engineer who knows what he wants from the oracle already commands half the kingdom.”</em> — <strong>Socrates</strong>, Republic of Tokens, 395 BC</sub>
 </div>
 <!--QUOTE:END-->
 
