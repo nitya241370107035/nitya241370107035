@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:Behold a senior architect: a developer who successfully restarted the container and billed for wisdom. -->
+<!-- LAST_QUOTE:Character is destiny, unless you store credentials in a public repository. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Diogenes: Behold a senior architect: a developer who successfully restarted the container and billed for wisdom. (Anecdotes of the Tub, 345 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Heraclitus: Character is destiny, unless you store credentials in a public repository. (Ephesian Security Notes, 490 BC)">
   </picture>
   <br/>
-  <sub><em>“Behold a senior architect: a developer who successfully restarted the container and billed for wisdom.”</em> — <strong>Diogenes</strong>, Anecdotes of the Tub, 345 BC</sub>
+  <sub><em>“Character is destiny, unless you store credentials in a public repository.”</em> — <strong>Heraclitus</strong>, Ephesian Security Notes, 490 BC</sub>
 </div>
 <!--QUOTE:END-->
 
