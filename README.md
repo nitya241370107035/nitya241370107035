@@ -31,15 +31,15 @@
 
 <!-- LAYER A: SCHEDULED GITHUB ACTION LIVE QUOTE -->
 <!--QUOTE:START-->
-<!-- LAST_QUOTE:We have two eyes and one keyboard, so we may read twice as many docs before pasting. -->
+<!-- LAST_QUOTE:Man is condemned to be full-stack; once thrown into production, he owns every broken webhook. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/quote-card-light.svg">
-    <img src="./assets/quote-card-dark.svg" width="840" alt="Zeno of Citium: We have two eyes and one keyboard, so we may read twice as many docs before pasting. (Stoic Fragments on Copy-Paste, 300 BC)">
+    <img src="./assets/quote-card-dark.svg" width="840" alt="Jean-Paul Sartre: Man is condemned to be full-stack; once thrown into production, he owns every broken webhook. (Existentialism Is a Runtime Error, 1946)">
   </picture>
   <br/>
-  <sub><em>“We have two eyes and one keyboard, so we may read twice as many docs before pasting.”</em> — <strong>Zeno of Citium</strong>, Stoic Fragments on Copy-Paste, 300 BC</sub>
+  <sub><em>“Man is condemned to be full-stack; once thrown into production, he owns every broken webhook.”</em> — <strong>Jean-Paul Sartre</strong>, Existentialism Is a Runtime Error, 1946</sub>
 </div>
 <!--QUOTE:END-->
 
